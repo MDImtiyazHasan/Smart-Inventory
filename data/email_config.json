@@ -1,0 +1,10 @@
+{
+    "SMTP_SERVER": "smtp.gmail.com",
+    "SMTP_PORT": 587,
+    "SENDER_EMAIL": "emone0843@gmail.com",
+    "SENDER_PASSWORD": "bbjx aeia lbjf izby",
+    "SENDER_NAME": "Smart Inventory System",
+    "email_purchases": true,
+    "email_sales": true,
+    "email_low_stock": false
+}
